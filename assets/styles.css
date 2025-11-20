@@ -1,0 +1,267 @@
+* {
+margin: 0;
+padding: 0;
+ 
+box-sizing: border-box;
+
+
+}
+
+
+.logo {
+font-size: 28px; font-weight: bold; padding-left: 25px; color: white;
+font-family: "Josefin Sans";
+}
+
+
+/* menu */
+.nav ul li a {
+text-decoration: none; font-weight: 500px;
+color: rgb(245, 245, 245); font-size: 18px;
+padding-right: 20px;
+font-family: "Josefin Sans";
+}
+
+
+.nav ul li a:hover { font-style: italic;
+color: rgb(236, 9, 9);
+}
+
+
+.nav ul {
+display: flex;
+ 
+gap: 20px;
+list-style: none; margin: 0;
+padding: 0;
+}
+
+
+/* bg color */
+.site-header {
+background-color: rgb(173, 2, 2); padding: 20px;
+}
+
+
+.header-inner { display: flex;
+justify-content: space-between; align-items: center;
+}
+
+
+/* bacground img*/
+.hero {
+background-image: url(image/bg\ pesan.jpg); background-size: cover;
+background-position: center; background-repeat: no-repeat; height: 550px; /* ukuran bg */ display: flex;
+justify-content: center; align-items: center; text-align: center;
+ 
+position: relative;
+}
+
+
+.hero::before{ content: ""; position: absolute; top: 0;
+width: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.3); backdrop-filter: blur(2px);
+}
+
+
+/* tulisan tengah */
+
+
+.hero *{
+position: relative; z-index: 2;
+color: rgb(255, 255, 255);	/*color tulisan kecil */ font-size: 20px;
+font-weight: 500px;
+
+
+}
+
+
+.hero-inner h2 { font-size: 35px;
+color: rgb(173, 0, 0); font-weight: bold;
+ 
+font-family: "Momo Trust Display", sans-serif; opacity: 0;
+animation: fadeSlide 1.5s ease forwards;
+
+
+}
+
+
+@keyframes fadeSlide { 0% {
+opacity: 0;
+transform: translateY(20px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+
+.hero-inner { display: flex;
+flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 10px;
+padding: 60px 20px;
+}
+
+
+.menu-toggle { display: none;
+ 
+}
+
+
+/* katalog */
+.Katalog {
+font-size: 28px; font-weight: bold; padding-left: 25px; color: white;
+font-family: "Josefin Sans";
+}
+.menu-section { 
+    padding: 40px 20px; 
+    text-align: center;
+
+}
+
+
+.menu-section h2 { font-size: 32px; color: #960000;
+font-family: "Josefin Sans"; margin-bottom: 25px; opacity: 0;
+animation: fadeSlide 1.5s ease forwards;
+}
+
+
+@keyframes fadeSlide { 0% {
+opacity: 0;
+transform: translateY(20px);
+}
+ 
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+
+.menu-grid { display: grid;
+grid-template-columns: repeat(3, 1fr); gap: 35px; /*besar table*/
+padding: 50px;
+}
+
+
+.menu-card { background: #ffffff;
+border-radius: 40px; /*kelengkungan table*/ padding: 25px; /*panjang table*/
+box-shadow: 0 8px 25px rgba(0,0,0,0.15); transition: 0.3s ease;
+text-align: center; cursor: pointer;
+font-family: "Josefin Sans";
+}
+
+
+.menu-card:hover {
+transform: translateY(-12px); background-color: #ff4848;
+}
+ 
+.menu-card img { width: 100%; height: 330px; border-radius: 10px; object-fit: contain;
+}
+
+
+.full-desc { display: none;
+margin-top: 10px; color: #333;
+line-height: 1.5;
+}
+
+
+.toggle-btn {
+margin-top: 10px; padding: 8px 15px; border: none; border-radius: 10px;
+background: #c00000; color: white;
+cursor: pointer; transition: 0.3s;
+}
+
+
+.toggle-btn:hover { background: #990000;
+}
+ 
+
+/* pemesanan */
+.pemesanan { font-size: 28px;
+font-weight: bold; padding-left: 25px; color: white;
+font-family: "Josefin Sans";
+}
+
+
+.pesan-section { padding: 40px 0;
+}
+
+
+.form-wrapper {
+max-width: 420px; margin: 40px auto; background: #f8f8f8; padding: 30px; border-radius: 16px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.12); transform: scale(80%); /*ukuran from */ transform-origin: top center;
+margin-top: 10px;
+}
+
+
+.form-wrapper h2 { text-align: center;
+ 
+margin-bottom: 20px;
+font-family: "Josefin Sans";
+}
+
+
+.form-pemesanan { margin-bottom: 10px;
+}
+
+
+.form-pemesanan label { display: block ; margin-bottom: 3px; font-weight: bold;
+font-family: "Josefin Sans";
+}
+
+
+.form-pemesanan input,
+.form-pemesanan textarea { width: 100%;
+padding: 11px 13px; background-color: #fafafa; border: 1px solid #ddd; border-radius: 11px;
+
+}
+
+
+.btn-submit { width: 100%; padding: 12px; border: none;
+ 
+border-radius: 12px; background-color: #a00101; color: white;
+font-size: 16px; font-weight: 600; cursor: pointer;
+transition: all 0.3s; /* efek hover */
+}
+
+
+.btn-submit:hover { background-color: #960000;
+transform: scale(1.05);	/* membesar */
+box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* bayangan */
+}
+
+
+.pesan-section { padding: 40px 0;
+background-image: url("image/bg\ rak\ buku.jpg"); background-size: cover;
+background-position: center; background-repeat: no-repeat; position: relative;
+height: 550px;
+}
+
+
+.pesan-section::before { content: "";
+position: absolute; inset: 0;
+ 
+backdrop-filter: blur(4px);	/* latar blur */
+}
+
+
+.form-wrapper { position: relative; z-index: 2;
+}
+
+
+/* agar tampilan sesuai monitor */
+
+
+@media (max-width: 768px) {
+.menu-grid {
+grid-template-columns: 1fr; gap: 15px;
+}
+
+
+.nav ul {
+flex-direction: column; gap: 10px;
+}
+}

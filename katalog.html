@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pojok Baca - Katalog</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">    
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<script>
+function toggleDesc(button) {
+    let card = button.parentElement;
+    let fullDesc = card.querySelector(".full-desc");
+
+    if (fullDesc.style.display === "block") {
+        fullDesc.style.display = "none";
+        button.textContent = "Selengkapnya";
+    } else {
+        fullDesc.style.display = "block";
+        button.textContent = "Tutup";
+    }
+}
+</script>
+
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="Katalog">Katalog🛒</h1>
+            <nav class="nav">
+                <ul>
+                   <li><a href="index.html">Utama</a></li>
+                    <li><a href="katalog.html">Katalog</a></li>
+                    <li><a href="pemesanan.html">Pemesanan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-section">
+        <h2>Rak Buku</h2>
+
+         <div class="menu-grid">
+
+        <div class="menu-card">
+            <img src="assets/image/janji.jpeg" alt="Janji">
+            <h3>Janji - Tere Liye</h3>
+            <p>Rp 80.000</p>
+            <p class="short-desc">Kita semua adalah pengembara di dunia ini ada yang hidup berkecukupan, ...</p>
+            <div class="full-desc">..ada yang terus berjuang, namun sama-sama mencari kebahagiaan dan makna hidup. Di balik setiap langkah dan setiap peristiwa, tersembunyi pertanyaan tentang apa yang benar-benar penting. Inilah kisah tentang sebuah janji, tentang perjalanan manusia dari hari ke hari, hingga pada akhirnya menepati janji terakhir yang pasti datang.</div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="assets/image/pulang.jpeg" alt="Pulang">
+            <h3>Pulang - Tere Liye</h3>
+            <p>Rp 80.000</p>
+             <p class="short-desc">Sebuah perjalanan panjang yang penuh kenangan...</p>
+            <div class="full-desc">,..pertanyaan, dan keputusan besar.
+                Ketika hidup memaksanya memilih arah, hanya satu kata yang tersisa: Pergi.</div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="assets/image/laut bercerita.jpg" alt="Laut Bercerita">
+            <h3>Laut Bercerita</h3>
+            <p>Rp 85.000</p>
+            <p class="short-desc">Kisah dua suara yang terhubung oleh satu sejarah kelam...</p>
+            <div class="full-desc"> Hilangnya para aktivis.Laut bercerita tentang pelarian dan penyiksaan, sementara Asmara menggambarkan penantian keluarga yang tak pernah mendapat jawaban.
+             Sebuah tribute untuk mereka yang pergi—dan yang tak kembali.</div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="assets/image/pada sebuah kapal.jpg" alt="Pada Sebuah Kapal">
+            <h3>Pada Sebuah Kapal</h3>
+            <p>Rp 120.000</p>
+             <p class="short-desc">Novel ini enggambarkan perempuan yang berani...</p>
+            <div class="full-desc">..berani menentukan arah hidupnya—tanpa menoleh ke belakang, tanpa tunduk pada aturan yang membatasi.
+            Melalui tokoh-tokohnya, Dini mengajak pembaca memahami keperempuanan bukan sebagai konsep, tetapi sebagai pengalaman yang hidup dan penuh ketegasan.</div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+            </div>
+
+        <div class="menu-card">
+            <img src="assets/image/Ayah.jpeg" alt="Ayah">
+            <h3>Ayah - Andrea Hirata</h3>
+            <p>Rp 70.000</p>
+             <p class="short-desc">Kisah kasih seorang ayah pada anaknya tulus, sederhana, dan menyentuh....</p>
+       <div class="full-desc">..Sabari memimpikan hari-hari indah bersama Zorro: dari pawai 17 Agustus hingga belajar mengaji, dari pasar malam hingga sore-sore bersepeda di taman. 
+        Cinta yang besar, pada anak kecil yang menjadi seluruh hidupnya.</div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="assets/image/sepatu ibu dompet ayah.jpg" alt="Sepatu Ibu Dompet Ayah">
+            <h3>Dompet Ayah Sepatu Ibu</h3>
+            <p>Rp 75.000</p>
+            <p class="short-desc">Dua anak gunung.Zenna dari Singgalang dan Asrul dari Marapi...</p>
+            <div class="full-desc">...menjalani masa kecil yang keras, kehilangan, dan perjuangan yang tak pernah selesai. 
+                Mereka tumbuh dengan mimpi sederhana: mengangkat derajat keluarga dan membangun kehidupan yang lebih baik.
+                Pertemuan mereka di kampus mengikat dua luka dan dua harapan menjadi satu perjalanan panjang.
+                Meski hidup terus menguji, Zenna dan Asrul selalu saling menguatkan:
+                “Kita pernah melewati yang lebih buruk dari ini.” </div>
+             <button class="toggle-btn" onclick="toggleDesc(this)">Selengkapnya</button>
+        </div>
+
+    </div>
+    </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Pojok Baca</p>
+    </footer>
+
+</body>
+</html>
